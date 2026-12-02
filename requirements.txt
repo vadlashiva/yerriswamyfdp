@@ -8,3 +8,10 @@ langchain-community
 langchain-text-splitters
 tavily-python
 langchain-core
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+beautifulsoup4
+sqlalchemy
