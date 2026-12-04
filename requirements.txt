@@ -1,0 +1,17 @@
+jupyter
+langchain
+langchain-openai
+langgraph
+python-dotenv
+langchain-mistralai
+langchain-community
+langchain-text-splitters
+tavily-python
+langchain-core
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+beautifulsoup4
+sqlalchemy
