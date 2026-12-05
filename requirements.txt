@@ -4,6 +4,7 @@ langchain-openai
 langgraph
 python-dotenv
 langchain-mistralai
+langchain-google-genai
 langchain-community
 langchain-text-splitters
 tavily-python
